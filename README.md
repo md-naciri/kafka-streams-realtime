@@ -1,4 +1,4 @@
-# Kafka Streams TP - Traitement de Données en Temps Réel
+# Kafka Streams: traitement de données en temps réel
 
 Ce projet implémente deux applications utilisant Apache Kafka et Kafka Streams pour le traitement de données en temps réel.
 
